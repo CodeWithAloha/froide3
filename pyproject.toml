@@ -60,7 +60,7 @@ dependencies = [
   "wand",
   "weasyprint>=65.1",
   "websockets",
-  "django-filingcabinet @ git+https://github.com/okfde/django-filingcabinet.git@main",
+  "django-filingcabinet @ git+https://github.com/okfde/django-filingcabinet.git@2492bb294dbe1a01ae9cc8baec4a25aa7f4980ec",
   "dogtail @ git+https://github.com/okfde/dogtail.git@main",
 ]
 
