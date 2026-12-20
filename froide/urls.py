@@ -28,6 +28,7 @@ def handler500(request):
     """
 
     from django.shortcuts import render
+    temp = None
 
     return render(request, "500.html", {"request": request}, status=500)
 
