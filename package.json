@@ -17,7 +17,7 @@
     "dev": "vite",
     "build": "vite build",
     "openapi": "openapi-ts",
-    "favicon": "real-favicon generate froide/static/img/logo/favicon.json favicon-result.json froide/static/img/logo"
+    "favicon": "realfavicon generate froide/static/img/logo/favicon.json favicon-result.json froide/static/img/logo"
   },
   "repository": {
     "type": "git",
@@ -35,11 +35,11 @@
     "@types/glidejs__glide": "^3.6.6",
     "@vitejs/plugin-vue": "^6.0.9",
     "autoprefixer": "^10.6.1",
-    "cli-real-favicon": "0.0.9",
     "eslint": "^9.39.2",
     "postcss": "^8.5.28",
     "prettier": "^3.9.9",
     "prettier-config-standard": "^7.0.0",
+    "realfavicon": "^0.9.3",
     "sass": "^1.105.0",
     "typescript": "^5.9.3",
     "vite": "^7.3.8",
